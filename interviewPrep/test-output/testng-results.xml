@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="7" total="8" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-14T14:38:00 IST" name="Default suite" finished-at="2026-06-14T14:38:13 IST" duration-ms="12521">
+    <groups>
+    </groups>
+    <test started-at="2026-06-14T14:38:00 IST" name="Default test" finished-at="2026-06-14T14:38:13 IST" duration-ms="12521">
+      <class name="tests.testautomationpractice.Test1">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.testautomationpractice.Test1@2d3379b4]" started-at="2026-06-14T14:38:00 IST" name="setup" finished-at="2026-06-14T14:38:05 IST" duration-ms="5252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="EightTest()[pri:0, instance:tests.testautomationpractice.Test1@2d3379b4]" started-at="2026-06-14T14:38:05 IST" name="EightTest" finished-at="2026-06-14T14:38:05 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- EightTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.testautomationpractice.Test1@2d3379b4]" started-at="2026-06-14T14:38:05 IST" name="tearDown" finished-at="2026-06-14T14:38:13 IST" duration-ms="7119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.testautomationpractice.Test1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

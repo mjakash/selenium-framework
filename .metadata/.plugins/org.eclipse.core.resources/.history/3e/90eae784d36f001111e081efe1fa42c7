@@ -1,0 +1,9 @@
+package test;
+
+public class Day1 {
+
+	public void demo() {
+		System.out.println("Welcome to TestNG");
+	}
+
+}

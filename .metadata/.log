@@ -1,0 +1,191 @@
+!SESSION 2026-06-24 19:11:15.087 -----------------------------------------------
+eclipse.buildId=4.39.0.202603060715
+java.version=25.0.2
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IN
+Framework arguments:  -product org.springframework.boot.ide.branding.springtools -keyring /Users/shazam/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -product org.springframework.boot.ide.branding.springtools -keyring /Users/shazam/.eclipse_keyring
+
+!ENTRY ch.qos.logback.classic 1 0 2026-06-24 19:11:16.267
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-06-24 19:11:21.616
+!MESSAGE Logback config file: /Users/shazam/Documents/Automation/.metadata/.plugins/org.eclipse.m2e.logback/logback.2.7.101.20251017-1242.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-06-24 19:11:21.757
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-24 19:11:21.757
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-06-24 19:11:21.934
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-06-24 19:11:21.934
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-06-24 19:11:24.624
+!MESSAGE [Info] Starting language server with binary lsp agent.
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-06-24 19:11:24.625
+!MESSAGE [Info] Found native binary in fragment bundle: com.microsoft.copilot.eclipse.core.agent.macosx.aarch64
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-06-24 19:11:24.807
+!MESSAGE [Info] Binary agent started successfully.
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-06-24 19:11:26.804
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[lsp] GitHub Copilot Language Server 1.457.0 initialized
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-06-24 19:11:26.929
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-06-24 19:11:26.930
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[certificates] Removed 1 expired certificates
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-06-24 19:11:26.956
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[default] Policy watcher started for GitHub Copilot Plugin
+
+!ENTRY org.eclipse.lsp4e 1 0 2026-06-24 19:11:26.956
+!MESSAGE [LS:GitHub Copilot Language Server][Info]	[GithubAvailableEmbeddingTypes] Could not find any available embedding types. Error: noSession
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-06-24 19:11:27.016
+!MESSAGE [LS:GitHub Copilot Language Server][Warning]	[McpAutoApproveService] Invalid McpAutoApproveService config, resetting to empty undefined
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-06-24 19:17:15.375
+!MESSAGE Timed out after waiting for 300ms for semantic tokens from Language Servers
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:1981)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2116)
+	at org.eclipse.lsp4e.jdt.LSJavaSemanticTokensProvider.computeSemanticTokens(LSJavaSemanticTokensProvider.java:68)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.getContributedSemanticTokens(SemanticHighlightingReconciler.java:423)
+	at org.eclipse.jdt.internal.ui.javaeditor.SemanticHighlightingReconciler.reconciled(SemanticHighlightingReconciler.java:470)
+	at org.eclipse.jdt.internal.ui.javaeditor.CompilationUnitEditor.reconciled(CompilationUnitEditor.java:1674)
+	at org.eclipse.jdt.internal.ui.text.java.JavaReconcilingStrategy.reconciled(JavaReconcilingStrategy.java:228)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.reconciled(JavaCompositeReconcilingStrategy.java:171)
+	at org.eclipse.jdt.internal.ui.text.JavaCompositeReconcilingStrategy.initialReconcile(JavaCompositeReconcilingStrategy.java:147)
+	at org.eclipse.jface.text.reconciler.MonoReconciler.initialProcess(MonoReconciler.java:98)
+	at org.eclipse.jdt.internal.ui.text.JavaReconciler.initialProcess(JavaReconciler.java:398)
+	at org.eclipse.jface.text.reconciler.AbstractReconciler$BackgroundWorker.lambda$0(AbstractReconciler.java:237)
+	at org.eclipse.core.runtime.jobs.Job$1.run(Job.java:166)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-06-24 19:20:14.336
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///Users/shazam/Documents/Automation/TestNGTutorial/src/tests/Day1.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-06-24 19:20:40.183
+!MESSAGE [Info] Document is null for editor: module-info.java
+
+!ENTRY com.microsoft.copilot.eclipse 1 0 2026-06-24 19:20:40.183
+!MESSAGE [Info] Completion handler is refreshed for the document: file:///Users/shazam/Documents/Automation/TestNGTutorial/src/module-info.java
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 19:20:54.437
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54141 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /var/folders/0d/bbthq70912x42dq1ndhlcdw00000gn/T/testng-eclipse--410490314/testng-customsuite.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54141 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /var/folders/0d/bbthq70912x42dq1ndhlcdw00000gn/T/testng-eclipse--410490314/testng-customsuite.xml
+
+!ENTRY org.eclipse.jface 2 0 2026-06-24 19:21:02.423
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-06-24 19:21:02.423
+!MESSAGE A conflict occurred for COMMAND+SHIFT+T:
+Binding(COMMAND+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(COMMAND+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 19:24:28.334
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54146 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /var/folders/0d/bbthq70912x42dq1ndhlcdw00000gn/T/testng-eclipse-373534355/testng-customsuite.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54146 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /var/folders/0d/bbthq70912x42dq1ndhlcdw00000gn/T/testng-eclipse-373534355/testng-customsuite.xml
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 19:29:43.506
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54152 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54152 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 19:31:23.084
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54155 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54155 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-06-24 19:31:56.484
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:430)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:66)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 19:37:29.156
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54161 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54161 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 19:39:39.438
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54165 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54165 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 21:04:22.883
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54418 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54418 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 21:08:22.085
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54421 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54421 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 21:15:56.393
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54450 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54450 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng.xml
+
+!ENTRY org.testng.eclipse 1 0 2026-06-24 21:22:08.691
+!MESSAGE [TestNGLaunchConfigurationDelegate] Launching:
+  Classpath: /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar /Users/shazam/Documents/Automation/TestNGTutorial/bin /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar /Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar
+  VMArgs:    -ea
+  Class:     org.testng.remote.RemoteTestNG
+  Args:      -serport 54454 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng2.xml
+java -ea -classpath /Applications/SpringToolsForEclipse.app/Contents/Eclipse/configuration/org.eclipse.osgi/622/0/.cp/lib/testng-remote.jar:/Users/shazam/Documents/Automation/TestNGTutorial/bin:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.testng_7.11.0.r202503091654.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/com.beust.jcommander_1.83.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/slf4j.api_2.0.17.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.yaml.snakeyaml_2.2.0.jar:/Applications/SpringToolsForEclipse.app/Contents/Eclipse/plugins/org.webjars.jquery_3.7.1.jar org.testng.remote.RemoteTestNG -serport 54454 -protocol json -d /Users/shazam/Documents/Automation/TestNGTutorial/test-output /Users/shazam/Documents/Automation/TestNGTutorial/testng2.xml

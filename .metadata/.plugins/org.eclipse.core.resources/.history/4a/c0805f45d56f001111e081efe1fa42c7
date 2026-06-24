@@ -1,0 +1,8 @@
+package tests;
+
+public class Day3 {
+	@Test
+	public void login() {
+
+	}
+}
